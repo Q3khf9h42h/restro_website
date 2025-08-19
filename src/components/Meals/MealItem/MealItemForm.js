@@ -11,9 +11,9 @@ const MealItemForm=(props)=>{
         event.preventDefault();
     
         const enteredAmount=amountInputRef.current.value;
+         const enteredAmountNumber= +enteredAmount;
     
-        const enteredAmountNumber= +enteredAmount;
-     if(
+         if(
         enteredAmount.trim().length===0 || 
         enteredAmountNumber<1|| 
         enteredAmountNumber>5

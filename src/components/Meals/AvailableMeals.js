@@ -7,13 +7,13 @@ const DUMMY_MEALS = [
       id: 'm1',
       name: 'Sushi',
       description: 'Finest fish and veggies',
-      price: 22.99,
+      price: 22.63,
     },
     {
       id: 'm2',
       name: 'Schnitzel',
       description: 'A german specialty!',
-      price: 16.5,
+      price: 16.30,
     },
     {
       id: 'm3',
@@ -25,7 +25,7 @@ const DUMMY_MEALS = [
       id: 'm4',
       name: 'Green Bowl',
       description: 'Healthy...and green...',
-      price: 18.99,
+      price: 18.46,
     },
   ];
 const AvailableMeals=()=>{
